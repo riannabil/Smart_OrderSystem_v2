@@ -6,6 +6,7 @@ import LoginPage from "@/pages/LoginPage";
 import AdminProductsPage from "@/pages/admin/AdminProductsPage";
 import CatalogPage from "@/pages/public/CatalogPage";
 import AdminSettingPage from "@/pages/admin/AdminSettingPage";
+import AdminOrdersPage from "@/pages/admin/AdminOrdersPage";
 
 function AdminDashboardPreview() {
   const { user } = useAuth();
@@ -177,11 +178,7 @@ export default function App() {
               path="/admin/orders"
               element={
                 <ProtectedRoute allowedRoles={["admin"]}>
-                  <PlaceholderPage
-                    title="Daftar Order Backoffice"
-                    stage="Tahap 3 — Silvi"
-                    contract="Kontrak 4.5, 4.6"
-                  />
+                  <AdminOrdersPage />
                 </ProtectedRoute>
               }
             />

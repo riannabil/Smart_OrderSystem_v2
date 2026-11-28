@@ -4,6 +4,7 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\HasOne;
 
 class OrderItem extends Model
 {
@@ -12,6 +13,7 @@ class OrderItem extends Model
     protected function casts(): array
     {
         return [
+            'scheduled_date' => 'date:Y-m-d',
             'quantity' => 'integer',
             'unit_price_snapshot' => 'integer',
             'is_cooked' => 'boolean',
@@ -29,8 +31,8 @@ class OrderItem extends Model
         return $this->belongsTo(Product::class);
     }
 
-    public function delivery(): BelongsTo
+    public function delivery(): HasOne
     {
-        return $this->belongsTo(Delivery::class);
+        return $this->hasOne(Delivery::class);
     }
 }

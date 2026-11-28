@@ -11,12 +11,19 @@ class Order extends Model
 {
     protected $guarded = ['id'];
 
+    protected $appends = ['order_code'];
+
     protected function casts(): array
     {
         return [
             'total_amount' => 'integer',
             'subscription_duration_days' => 'integer',
         ];
+    }
+
+    public function getOrderCodeAttribute(): string
+    {
+        return 'PM-' . str_pad((string) $this->id, 4, '0', STR_PAD_LEFT);
     }
 
     public function customer(): BelongsTo
