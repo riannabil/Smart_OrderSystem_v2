@@ -5,6 +5,7 @@ import DashboardLayout from "@/layouts/DashboardLayout";
 import LoginPage from "@/pages/LoginPage";
 import AdminProductsPage from "@/pages/admin/AdminProductsPage";
 import CatalogPage from "@/pages/public/CatalogPage";
+import AdminSettingPage from "@/pages/admin/AdminSettingPage";
 
 function AdminDashboardPreview() {
   const { user } = useAuth();
@@ -224,11 +225,7 @@ export default function App() {
               path="/admin/settings"
               element={
                 <ProtectedRoute allowedRoles={["admin"]}>
-                  <PlaceholderPage
-                    title="Pengaturan Harga Matang"
-                    stage="Tahap 2 — Silvi"
-                    contract="Kontrak 3.2, 3.3"
-                  />
+                  <AdminSettingPage />
                 </ProtectedRoute>
               }
             />
