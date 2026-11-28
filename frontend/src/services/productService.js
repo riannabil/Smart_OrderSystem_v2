@@ -2,7 +2,7 @@ import api from "@/lib/axios";
 import { initialProductsMock } from "@/mocks/productsMock";
 
 // Ubah menjadi false setelah PR API Produk Ahmad (Kontrak 2.1 - 2.3) di-merge ke main
-const USE_MOCK = true;
+const USE_MOCK = false;
 
 let mockStore = [...initialProductsMock];
 
