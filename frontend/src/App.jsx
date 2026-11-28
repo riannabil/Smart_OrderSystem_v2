@@ -7,6 +7,8 @@ import AdminProductsPage from "@/pages/admin/AdminProductsPage";
 import CatalogPage from "@/pages/public/CatalogPage";
 import AdminSettingPage from "@/pages/admin/AdminSettingPage";
 import AdminOrdersPage from "@/pages/admin/AdminOrdersPage";
+import OrderStatusPage from "@/pages/public/OrderStatusPage";
+import AdminManualPaymentsPage from "@/pages/admin/AdminManualPaymentsPage";
 
 function AdminDashboardPreview() {
   const { user } = useAuth();
@@ -149,6 +151,7 @@ export default function App() {
         <Routes>
           <Route path="/login" element={<LoginPage />} />
           <Route path="/catalog" element={<CatalogPage />} />
+          <Route path="/track" element={<OrderStatusPage />} />
 
           <Route
             element={
@@ -186,11 +189,7 @@ export default function App() {
               path="/admin/payments/manual"
               element={
                 <ProtectedRoute allowedRoles={["admin"]}>
-                  <PlaceholderPage
-                    title="Verifikasi Pembayaran Manual"
-                    stage="Tahap 4 — Silvi"
-                    contract="Kontrak 5.3"
-                  />
+                  <AdminManualPaymentsPage />
                 </ProtectedRoute>
               }
             />
