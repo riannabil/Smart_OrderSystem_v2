@@ -14,6 +14,15 @@ return [
     |
     */
 
+    'midtrans' => [
+        'server_key' => env('MIDTRANS_SERVER_KEY'),
+        'client_key' => env('MIDTRANS_CLIENT_KEY'),
+        'signature_key' => env('MIDTRANS_SIGNATURE_KEY'),
+        'snap_url' => env('MIDTRANS_SNAP_URL'),
+        'api_url' => env('MIDTRANS_API_URL'),
+        'prefix' => env('MIDTRANS_PREFIX', 'KF'),
+    ],
+
     'postmark' => [
         'key' => env('POSTMARK_API_KEY'),
     ],

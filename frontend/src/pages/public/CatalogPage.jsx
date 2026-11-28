@@ -265,6 +265,12 @@ export default function CatalogPage() {
                 </span>
               )}
             </button>
+            <Link
+              to="/track"
+              className="h-9 px-3 rounded-lg border border-border bg-surface hover:bg-surface-container-low text-[12px] font-medium text-on-surface flex items-center gap-1.5 transition-colors"
+            >
+              <span>Lacak Order</span>
+            </Link>
 
             <Link
               to="/login"
@@ -602,6 +608,12 @@ export default function CatalogPage() {
                       {formatRupiah(createdOrder.total_amount)}
                     </span>
                   </div>
+                  <Link
+                    to={`/track?code=${createdOrder.order_code}&phone=${createdOrder.customer_phone_snapshot}`}
+                    className="w-full h-9 rounded-lg bg-brand-gold text-primary text-[13px] font-semibold flex items-center justify-center"
+                  >
+                    Lanjut ke Pembayaran & Status Order
+                  </Link>
                   <button
                     type="button"
                     onClick={() => {
