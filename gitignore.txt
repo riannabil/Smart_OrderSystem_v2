@@ -1,0 +1,51 @@
+# ── Rahasia. Jangan pernah di-commit.
+.env
+.env.*
+!.env.example
+*.pem
+auth.json
+
+# ── Dependensi. Dipasang ulang dari composer.json / package.json.
+/vendor
+vendor/
+/node_modules
+node_modules/
+
+# ── Hasil build dan cache Laravel
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/framework/cache/*
+!/storage/framework/cache/.gitignore
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+/storage/logs/*
+!/storage/logs/.gitignore
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+
+# ── Hasil build frontend
+/dist
+dist/
+/build
+build/
+.next/
+.nuxt/
+.vite/
+.angular/
+
+# ── Basis data lokal
+*.sqlite
+*.sqlite-journal
+
+# ── Perkakas dan sistem operasi
+.idea/
+.vscode/
+.phpunit.result.cache
+.DS_Store
+Thumbs.db
+npm-debug.log*
+yarn-error.log*
